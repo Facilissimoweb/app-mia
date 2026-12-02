@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/portfolio/ru",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/portfolio/ru/",
+      "destination": "/index.html"
+    }
+  ]
+}
