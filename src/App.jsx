@@ -8,6 +8,7 @@ import LegalPolicies from './components/LegalPolicies.jsx'
 import MethodSection from './components/MethodSection.jsx'
 import PricingSection from './components/PricingSection.jsx'
 import StackAiRibbon from './components/StackAiRibbon.jsx'
+import RuPortfolioPage from './components/RuPortfolioPage.jsx'
 import brandLogo from './assets/mtrdesignlogo.png'
 import {
   GENERAL_WHATSAPP_MESSAGE,
@@ -16,9 +17,11 @@ import {
 } from './data/contact.js'
 
 function App() {
+  const isRuPortfolio = window.location.pathname.replace(/\/+$/, '') === '/portfolio/ru'
+
   return (
     <CookieConsentManager>
-      <LandingPage />
+      {isRuPortfolio ? <RuPortfolioPage /> : <LandingPage />}
     </CookieConsentManager>
   )
 }

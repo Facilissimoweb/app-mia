@@ -177,6 +177,16 @@ export default function ExamplesSection() {
               )
             })}
           </div>
+          <aside className="ru-project-callout">
+            <div>
+              <span className="ru-project-label">CASE STUDY · WEB APP CULTURALE</span>
+              <h3>Rù — un rifugio per seguire la curiosità.</h3>
+              <p>Quattro mondi da esplorare, una Libreria personale e una guida in chat facoltativa.</p>
+            </div>
+            <a className="button button-outline" href="/portfolio/ru">
+              Leggi il case study <Icon>arrow_forward</Icon>
+            </a>
+          </aside>
         </div>
       </section>
 

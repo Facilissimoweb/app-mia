@@ -285,6 +285,11 @@ h1, h2, h3, p { margin-top: 0; }
 .examples-section .section-heading { max-width: 700px; }
 .examples-section .eyebrow { color: var(--violet); }
 .examples-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.ru-project-callout { display: flex; align-items: center; justify-content: space-between; gap: 24px; margin-top: 16px; padding: 22px 24px; border: 1px solid rgba(198, 214, 155, .2); border-radius: 9px; background: linear-gradient(110deg, rgba(40, 50, 39, .62), rgba(20, 25, 25, .62)); }
+.ru-project-label { color: #c6d69b; font-size: .5625rem; letter-spacing: .13em; }
+.ru-project-callout h3 { margin: 8px 0 5px; font-family: var(--outfit); font-size: 1.125rem; font-weight: 500; }
+.ru-project-callout p { margin: 0; color: var(--muted); font-size: .6875rem; line-height: 1.65; }
+.ru-project-callout .button { flex: 0 0 auto; border-color: rgba(198, 214, 155, .3); }
 .example-card { display: flex; flex-direction: column; min-width: 0; min-height: 360px; padding: 24px; border: 1px solid var(--border); border-radius: 10px; background: linear-gradient(145deg, rgba(28, 32, 41, .88), rgba(17, 21, 30, .94)); }
 .example-card-concept { border-color: rgba(239, 166, 75, .3); background: radial-gradient(ellipse at 100% 0%, rgba(196, 91, 47, .12), transparent 48%), linear-gradient(145deg, #211a17, #17171b 64%, #11151e); box-shadow: 0 14px 42px -30px rgba(238, 142, 56, .5); }
 .example-card-top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
@@ -644,6 +649,8 @@ h1, h2, h3, p { margin-top: 0; }
   .stack-card { padding: 16px; }
   .stack-card p { font-size: 0.6875rem; }
   .examples-grid { grid-template-columns: 1fr; gap: 10px; }
+  .ru-project-callout { align-items: flex-start; flex-direction: column; padding: 19px; }
+  .ru-project-callout .button { width: 100%; }
   .example-card { min-height: 0; padding: 20px; }
   .example-card h3 { font-size: 1.1875rem; }
   .example-description { font-size: 0.6875rem; }
